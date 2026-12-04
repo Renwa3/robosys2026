@@ -1,7 +1,7 @@
 # robosys2026
 
 
-# hisortコマンド(課題1)
+# hisortコマンド
 ![test](https://github.com/Renwa3/robosys2026/actions/workflows/test.yml/badge.svg)
 - コマンド履歴形式のテキスト（標準入力またはシェルの `history`）から、コマンドの実行回数を集計して上位15件を表示するコマンドです。プレフィックス（先頭一致の文字列）を指定して絞り込むこともできます。
 
@@ -19,8 +19,8 @@
 実行権限を付けたうえで、標準入力から履歴形式のデータを渡して使います。
 - 入力例
 ```
-chmod +x hisort
-cat　history | ./hisort
+$ chmod +x hisort
+$ cat history | ./hisort
 ```
 - 出力例
 ```
@@ -33,10 +33,10 @@ cat　history | ./hisort
  1 hisort "git p"
 ...
 ```
-1行1文字列のテキストファイルを読み込んだり、先頭の文字列で絞ることも可能です。
+1行1文字列のテキストファイルを読み込んだり、先頭の文字列で絞ることも可能です。(sample_text.txtは例として用意したテキストファイルです。)
 - 入力例
 ```
-cat sample_text.txt | ./hisort ap
+$ cat sample_text.txt | ./hisort ap
 ```
 - 出力例
 ```
@@ -49,8 +49,8 @@ cat sample_text.txt | ./hisort ap
 `history`から直近の200件を読み込みます。
 - 入力例
 ```
-source ./hisort
-hisort
+$ source ./hisort
+$ hisort
 ```
 - 出力例
 ```
